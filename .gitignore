@@ -1,10 +1,12 @@
-tmp/
 # Python
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 .Python
+env/
+venv/
+ENV/
 build/
 develop-eggs/
 dist/
@@ -20,34 +22,21 @@ wheels/
 *.egg-info/
 .installed.cfg
 *.egg
-search_result.txt
-
-# Virtual environments
-venv/
-ENV/
-env/
-.venv/
 
 # IDE
-.idea/
 .vscode/
+.idea/
 *.swp
 *.swo
 *~
-plan.md
 
 # Temp files
+temp/
+tmp/
 *.tmp
-*.temp
-title.txt
-content.txt
-
-# Config with sensitive data
-config/accounts.json
-
-# Images
-images/publish_temp/*
-!images/publish_temp/.gitkeep
+*.backup
+temp_*.jpg
+cover_opt.jpg
 
 # OS
 .DS_Store

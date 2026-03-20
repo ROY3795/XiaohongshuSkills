@@ -152,10 +152,16 @@ def launch_chrome(
     print(f"  profile dir: {user_data_dir}")
     print(f"  debug port : {port}")
 
+    # Set DISPLAY for X11 on Linux
+    env = os.environ.copy()
+    if sys.platform.startswith('linux') and 'DISPLAY' not in env:
+        env['DISPLAY'] = ':1'
+    
     proc = subprocess.Popen(
         cmd,
         stdout=subprocess.DEVNULL,
         stderr=subprocess.DEVNULL,
+        env=env,
     )
     _chrome_process = proc
 
